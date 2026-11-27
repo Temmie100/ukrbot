@@ -1,5 +1,6 @@
-aiogram>=3.0.0
-flask
-python-dotenv
-motor
+aiogram>=3.4,<4
+motor>=3.6,<4
 pymongo
+python-dotenv
+Flask>=3.0
+tzdata

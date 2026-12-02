@@ -2046,7 +2046,7 @@ async def cmd_pigtop(message: Message):
 
     for i, p in enumerate(pigs):
         name = escape(p["name"])
-        owner = p.get("owner_name")
+        owner = "власник хряка:" + p.get("owner_name")
         owner_part = f" ({escape(owner)})" if owner else ""
         text += f"{medals[i]} {name}{owner_part} — <b>{p['mass']} кг</b>\n"
 
